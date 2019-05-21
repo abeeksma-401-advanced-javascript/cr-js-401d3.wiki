@@ -31,10 +31,28 @@ Hello world`
     * 3 numbers, middle increments with functionality additions, first number increments with compatibility breaking
     * ^ indicates any version compatible with given number can be installed
     * npm publish, publishes a package with name and versions listed in package.json file to registry
+
   * The file system module
-    * 
-    * 
-    * 
+    * fs module exports functions for working with files and dirs
+    *
+ 
+  * HTTP module
+    * provides functionality for running HTTP servers and making requests
+    *`const {createServer} = require("http");
+let server = createServer((request, response) => {
+response.writeHead(200, {"Content-Type": "text/html"});
+response.write(`
+<h1>Hello!</h1>
+<p>You asked for <code>${request.url}</code></p>`);
+response.end();
+});
+server.listen(8000);
+console.log("Listening! (port 8000)");` example for creating a server
+    
+  *Streams
+    *writable streams have a write method that can write something to a stream
+    *resume reading and note taking on page 359 eloquent js
+
 * about nodejs
  
 * just another guide to ES6
