@@ -1,5 +1,5 @@
 ## Concepts to know in React.JS
-*The component lifecycle
+* The component lifecycle
   * components are born, do something, then die.
   * They are constructed
   * Then they are rendered
